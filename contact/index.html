@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — demander un pré-audit gratuit | Amer Web</title>
+  <meta name="description" content="Demandez votre pré-audit RGPD gratuit ou parlons de votre projet : deux champs obligatoires seulement. Réponse sous 24 h ouvrées, l'après-midi (heure de Paris)." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <script src="/js/main.js" defer></script>
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/">Amer Web<small>Shopify · diagnostic technique</small></a>
+      <button class="menu-button" type="button" data-menu-button aria-expanded="false" aria-controls="main-nav">
+        <span class="bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span class="menu-label-open">Ouvrir le menu</span>
+        <span class="menu-label-close">Fermer le menu</span>
+      </button>
+      <nav class="main-nav" id="main-nav" data-menu aria-label="Navigation principale">
+        <a href="/diagnostic-rgpd/">Diagnostic RGPD</a>
+        <a href="/services/">Services</a>
+        <a href="/a-propos/">À propos</a>
+        <a class="btn btn-primary" href="/contact/">Demander un pré-audit</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <p class="kicker">[ 01 · Contact ]</p>
+          <h1>Parlons de votre boutique.</h1>
+          <p class="lead">Votre e-mail et l&rsquo;adresse de votre boutique suffisent pour lancer un pré-audit gratuit. Je réponds sous 24&nbsp;h ouvrées, l&rsquo;après-midi (heure de Paris).</p>
+          <p class="hero-note">Pré-audit offert · Sans engagement</p>
+        </div>
+        <aside class="hero-card" aria-label="Ce qui se passe après votre demande">
+          <h2>Après votre demande</h2>
+          <ul class="check-list">
+            <li>
+              <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></span>
+              <div><strong>Je scanne votre page d&rsquo;accueil</strong><span>Automatiquement, si vous avez demandé le pré-audit.</span></div>
+            </li>
+            <li>
+              <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></span>
+              <div><strong>Vous recevez un lien personnel</strong><span>Votre rapport en ligne, sous 24&nbsp;h ouvrées.</span></div>
+            </li>
+            <li>
+              <span class="check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4L19 7"/></svg></span>
+              <div><strong>Vous décidez de la suite</strong><span>Corriger vous-même, avec votre prestataire, ou avec moi.</span></div>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section-alt">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">[ 02 · Formulaire ]</p>
+          <h2>Votre demande.</h2>
+        </div>
+        <form class="form-grid" data-contact action="/api/contact.php" method="post" novalidate>
+          <div class="field">
+            <label for="email">Adresse e-mail <strong aria-hidden="true">*</strong></label>
+            <span class="hint" id="email-hint">Pour vous répondre.</span>
+            <input type="email" id="email" name="email" required aria-describedby="email-hint" autocomplete="email" />
+          </div>
+          <div class="field">
+            <label for="boutique">Adresse de votre boutique <strong aria-hidden="true">*</strong></label>
+            <span class="hint" id="boutique-hint">Exemple&nbsp;: maboutique.fr</span>
+            <input type="text" id="boutique" name="boutique" required aria-describedby="boutique-hint" placeholder="maboutique.fr" />
+          </div>
+          <fieldset class="field">
+            <legend>Votre demande</legend>
+            <div class="radio-set">
+              <label><input type="radio" name="demande" value="pre-audit" checked /> Pré-audit gratuit</label>
+              <label><input type="radio" name="demande" value="audit-renforce" /> Audit renforcé</label>
+              <label><input type="radio" name="demande" value="autre-service" /> Autre service</label>
+              <label><input type="radio" name="demande" value="autre-question" /> Autre question</label>
+            </div>
+          </fieldset>
+          <div class="field">
+            <label for="prenom">Prénom</label>
+            <input type="text" id="prenom" name="prenom" autocomplete="given-name" />
+          </div>
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message"></textarea>
+          </div>
+          <p class="hp-field" aria-hidden="true">
+            <label for="website">Ne pas remplir</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off" />
+          </p>
+          <p class="form-status" data-status role="status" aria-live="polite"></p>
+          <div>
+            <button class="btn btn-primary" type="submit">Envoyer ma demande</button>
+          </div>
+          <p class="form-notice">Les informations saisies sont traitées par Yann Morgan (micro-entreprise), uniquement pour répondre à votre demande et réaliser votre pré-audit. Elles me sont transmises par e-mail et ne sont pas enregistrées sur ce site. Le pré-audit est réalisé avec mon outil d&rsquo;analyse&nbsp;: vous recevez un lien personnel vers votre rapport en ligne, qui me permet de savoir s&rsquo;il a été consulté. Je conserve ces informations au maximum 12&nbsp;mois après notre dernier échange, puis je les supprime. Vous pouvez y accéder, les rectifier ou demander leur suppression en écrivant à contact@[domaine]. En savoir plus&nbsp;: <a href="/confidentialite/">politique de confidentialité</a>.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/">Amer Web</a>
+          <p>Diagnostic technique RGPD pour boutiques Shopify. Yann Morgan, basé en Martinique, à distance pour toute la France.</p>
+        </div>
+        <div>
+          <h2>Le site</h2>
+          <ul>
+            <li><a href="/diagnostic-rgpd/">Diagnostic RGPD</a></li>
+            <li><a href="/services/">Services</a></li>
+            <li><a href="/a-propos/">À propos</a></li>
+            <li><a href="/contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h2>Légal</h2>
+          <ul>
+            <li><a href="/mentions-legales/">Mentions légales</a></li>
+            <li><a href="/confidentialite/">Politique de confidentialité</a></li>
+            <li><a href="/cookies/">Cookies</a></li>
+            <li><a href="/acces-collaborateur/">Accès collaborateur Shopify</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Ce site ne dépose aucun traceur publicitaire et ne charge aucune ressource tierce&nbsp;: vérifiez-le.</p>
+        <p>© <span data-year>2025</span> Yann Morgan — Amer Web · <a href="mailto:contact@[domaine]">contact@[domaine]</a></p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,21 @@
+# Amer Web — cible o2switch (Apache). Les URLs en dossiers (index.html)
+# fonctionnent telles quelles ; ce fichier ajoute erreurs, en-têtes et
+# redirections des anciennes URLs .html.
+
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteRule ^index\.html$ / [R=301,L]
+  RewriteRule ^pre-audit-rgpd-gratuit\.html$ /contact/ [R=301,L]
+  RewriteRule ^audit-rgpd-approfondi\.html$ /diagnostic-rgpd/ [R=301,L]
+  RewriteRule ^politique-confidentialite\.html$ /confidentialite/ [R=301,L]
+  RewriteRule ^mentions-legales\.html$ /mentions-legales/ [R=301,L]
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set X-Frame-Options "DENY"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>

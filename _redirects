@@ -1,5 +1,9 @@
-/index            /index.html                    200
-/pre-audit-rgpd-gratuit      /pre-audit-rgpd-gratuit.html      200
-/audit-rgpd-approfondi       /audit-rgpd-approfondi.html       200
-/mentions-legales            /mentions-legales.html            200
-/politique-confidentialite   /politique-confidentialite.html   200
+# Anciennes URLs (premier déploiement) vers la nouvelle arborescence
+/index.html                          /                          301
+/pre-audit-rgpd-gratuit              /contact/                  301
+/pre-audit-rgpd-gratuit.html         /contact/                  301
+/audit-rgpd-approfondi               /diagnostic-rgpd/          301
+/audit-rgpd-approfondi.html          /diagnostic-rgpd/          301
+/politique-confidentialite           /confidentialite/          301
+/politique-confidentialite.html      /confidentialite/          301
+/mentions-legales.html               /mentions-legales/         301
